@@ -76,7 +76,7 @@ OpenWrt Project is a Linux operating system targeting embedded devices. Instead 
 1. Enter the build environment:
 ```
 cd devenv
-docker compose run --rm builder
+docker-compose run --rm builder
 ```
 
 2. Configure and build:
